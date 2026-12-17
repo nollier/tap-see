@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tap&amp;See, l’outil d’aide à la vente des magasins de meubles</title>
+<meta name="description" content="Regardez la vidéo d’une minute, puis essayez Tap&amp;See, sans mot de passe.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3C2415">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:title" content="Tap&amp;See, en une minute">
+<meta property="og:description" content="Regardez la vidéo, puis essayez l’outil, sans mot de passe.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://tap-see.com/carte/partage.jpg">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone.png">
+<link rel="preload" href="p/dm.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="p/pf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://tap-see-app.pages.dev">
+<style>
+@font-face{font-family:DM;src:url(p/dm.woff2) format("woff2");font-weight:100 1000;font-display:swap}
+@font-face{font-family:PF;src:url(p/pf.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:PF;src:url(p/pfi.woff2) format("woff2");font-weight:800;font-style:italic;font-display:swap}
+:root{--brun:#3C2415;--fonce:#2A1A0E;--moyen:#6B4C3B;--or:#C4A265;--orclair:#D4B97A;--beige:#F5F0E8;--creme:#FDFAF5}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;background:var(--brun)}
+body{font-family:DM,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--brun);background:var(--creme);min-height:100vh;min-height:100svh;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+header{background:var(--brun);color:var(--creme);padding:calc(env(safe-area-inset-top) + 15px) 20px 15px;text-align:center}
+.logo{font-family:PF,Georgia,serif;font-weight:800;font-size:27px;line-height:1;letter-spacing:-.02em;white-space:nowrap}
+.logo i{color:var(--or);margin:0 .012em 0 -.005em}
+.film{position:relative;background:var(--fonce);width:100%}
+.cadre{position:relative;width:100%;aspect-ratio:16/9;background:var(--fonce);overflow:hidden}
+video{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;background:var(--fonce)}
+.son{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;border:0;cursor:pointer;font:700 17px/1 DM,sans-serif;color:var(--fonce);background:var(--orclair);height:48px;padding:0 22px 0 18px;border-radius:24px;box-shadow:0 8px 26px rgba(20,12,7,.45);white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.son svg{width:22px;height:22px;flex:none}
+.son[hidden]{display:none}
+.son::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 0 0 rgba(212,185,122,.75);animation:onde 2.2s ease-out infinite}
+@keyframes onde{0%{box-shadow:0 0 0 0 rgba(212,185,122,.7)}70%,100%{box-shadow:0 0 0 18px rgba(212,185,122,0)}}
+main{flex:1;width:100%;max-width:560px;margin:0 auto;padding:26px 20px 30px;text-align:center}
+h1{font-family:PF,Georgia,serif;font-weight:800;font-size:27px;line-height:1.16;letter-spacing:-.015em;text-wrap:balance}
+.essai{display:flex;align-items:center;justify-content:center;gap:12px;height:64px;margin:22px 0 0;border-radius:18px;background:var(--brun);color:var(--creme);font-weight:700;font-size:21px;letter-spacing:-.01em;box-shadow:0 12px 30px rgba(60,36,21,.24);transition:transform .15s ease,background .15s ease}
+.essai:active{transform:scale(.985)}
+.essai svg{width:22px;height:22px;flex:none;stroke:var(--orclair)}
+.note{margin-top:12px;font-size:16px;line-height:1.4;color:var(--moyen)}
+.apercu{display:block;margin:24px auto 0;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 2px 0 rgba(196,162,101,.35),0 18px 44px rgba(60,36,21,.14)}
+.apercu img{display:block;width:100%;height:auto}
+.promesse{margin:26px 0 0;font-weight:700;font-size:18px;line-height:1.35;text-wrap:balance}
+.promesse b{color:#8A6A2F;font-weight:700}
+footer{background:var(--beige);padding:26px 20px calc(env(safe-area-inset-bottom) + 26px);text-align:center}
+footer p.q{font-family:PF,Georgia,serif;font-weight:800;font-size:22px;letter-spacing:-.01em}
+.joindre{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:520px;margin:16px auto 0}
+.joindre a{flex:1 1 220px;display:flex;align-items:center;justify-content:center;height:54px;border-radius:15px;background:#fff;box-shadow:inset 0 0 0 1.5px rgba(196,162,101,.6);font-weight:700;font-size:18px;white-space:nowrap}
+.noms{margin-top:18px;font-size:14px;color:var(--moyen)}
+.noms a{text-decoration:underline;text-underline-offset:3px}
+@media (hover:hover){.essai:hover{background:var(--fonce)}.joindre a:hover{background:var(--creme)}}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+@media (min-width:820px){
+ header{padding-block:20px}.logo{font-size:32px}
+ .film{padding:0 24px 34px;background:linear-gradient(var(--brun) 62%,var(--creme) 62%)}
+ .cadre{max-width:min(1080px,calc((100svh - 330px)*16/9));margin:0 auto;border-radius:20px;box-shadow:0 30px 80px rgba(42,26,14,.38)}
+ main{padding-top:8px}h1{font-size:34px}.son{height:54px;font-size:19px;bottom:24px;border-radius:27px}
+}
+@media (prefers-reduced-motion:reduce){.son::after{animation:none}}
+</style>
+</head>
+<body>
+<header><span class="logo">Tap<i>&amp;</i>See</span></header>
+<section class="film" aria-label="Présentation de Tap&amp;See en une minute">
+ <div class="cadre">
+  <video id="v" src="video.mp4?v=2" poster="affiche.jpg" autoplay muted playsinline preload="auto" width="1280" height="720" aria-label="Vidéo de présentation de Tap&amp;See, une minute"></video>
+  <button class="son" id="son" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.6L13 19V5L7.6 9.5z" fill="currentColor"/><path id="ondes" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.6 8.6 0 0 1 0 12"/></svg><span id="mot">Activer le son</span></button>
+ </div>
+</section>
+<main>
+ <h1>L’outil d’aide à la vente des magasins de meubles</h1>
+ <a class="essai" href="https://tap-see-app.pages.dev/essai">Essayer Tap&amp;See<svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+ <p class="note">Sans mot de passe, sans inscription.</p>
+ <p class="promesse">Installé et prêt à l’emploi <b>en moins de 2&nbsp;semaines</b></p>
+</main>
+<footer>
+ <p class="q">On en parle&nbsp;?</p>
+ <div class="joindre"><a href="tel:+33661770410">06 61 77 04 10</a><a href="mailto:contact@tap-see.com">contact@tap-see.com</a></div>
+ <p class="noms">Nicolas Ollier · Mathéo Gomez<br><a href="https://tap-see.com">tap-see.com</a> · <a href="https://tap-see.com/mentions-legales.html">Mentions légales</a></p>
+</footer>
+<script>
+// La vidéo démarre seule, sans le son (règle des navigateurs). Un appui : elle repart du début, avec le son.
+const v=document.getElementById('v'),b=document.getElementById('son'),m=document.getElementById('mot');let avecSon=false;
+const lancer=()=>{const p=v.play();if(p)p.catch(()=>{m.textContent='Regarder la vidéo';b.hidden=false;});};
+v.muted=true;lancer();
+const son=()=>{avecSon=true;v.muted=false;v.volume=1;try{v.currentTime=0}catch(e){}v.controls=true;b.hidden=true;const p=v.play();if(p)p.catch(()=>{avecSon=false;v.controls=false;m.textContent='Regarder la vidéo';b.hidden=false;});};
+b.addEventListener('click',son);
+v.addEventListener('click',()=>{if(!avecSon)son();});
+v.addEventListener('ended',()=>{avecSon=false;v.controls=false;m.textContent='Revoir avec le son';b.hidden=false;});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!avecSon&&v.paused&&!v.ended)lancer();});
+</script>
+</body>
+</html>
